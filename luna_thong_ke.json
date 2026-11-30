@@ -1,46 +1,28 @@
 {
- "cap_nhat": "2026-11-27T18:00+07:00",
+ "cap_nhat": "2026-11-30T09:00+07:00",
  "nguoi_dung": {
   "d7": 4,
-  "d7_truoc": 10,
+  "d7_truoc": 7,
   "d30": 10,
-  "d30_truoc": 0
+  "d30_truoc": 4
  },
  "cau_hoi": {
-  "hom_nay": 18,
-  "hom_qua_cung_gio": 9,
-  "d7": 27,
-  "d7_truoc": 75,
-  "d30": 169,
-  "d30_truoc": 0
+  "hom_nay": 12,
+  "hom_qua_cung_gio": 0,
+  "d7": 39,
+  "d7_truoc": 46,
+  "d30": 164,
+  "d30_truoc": 17
  },
  "nhom_d30": {
-  "lenh": 14,
-  "ai": 125,
-  "chua": 30
+  "lenh": 13,
+  "ai": 124,
+  "chua": 27
  },
- "ty_le_tra_loi_d30": 82.2,
- "ty_le_lenh_d30": 10.1,
+ "ty_le_tra_loi_d30": 83.5,
+ "ty_le_lenh_d30": 9.5,
  "phan_hoi_trung_vi_giay_d30": 12.0,
  "theo_ngay": [
-  {
-   "ngay": "2026-10-29",
-   "lenh": 0,
-   "ai": 11,
-   "chua": 3
-  },
-  {
-   "ngay": "2026-10-30",
-   "lenh": 0,
-   "ai": 0,
-   "chua": 1
-  },
-  {
-   "ngay": "2026-10-31",
-   "lenh": 1,
-   "ai": 1,
-   "chua": 0
-  },
   {
    "ngay": "2026-11-01",
    "lenh": 0,
@@ -202,16 +184,38 @@
    "lenh": 1,
    "ai": 17,
    "chua": 0
+  },
+  {
+   "ngay": "2026-11-28",
+   "lenh": 0,
+   "ai": 0,
+   "chua": 0
+  },
+  {
+   "ngay": "2026-11-29",
+   "lenh": 0,
+   "ai": 0,
+   "chua": 0
+  },
+  {
+   "ngay": "2026-11-30",
+   "lenh": 0,
+   "ai": 11,
+   "chua": 1
   }
  ],
  "top_lenh_d30": [
   {
-   "lenh": "dat-hang",
-   "so": 19
+   "lenh": "leadtime-tb",
+   "so": 24
   },
   {
-   "lenh": "leadtime-tb",
+   "lenh": "dat-hang",
    "so": 18
+  },
+  {
+   "lenh": "khieu-nai",
+   "so": 14
   },
   {
    "lenh": "don-invoice",
@@ -220,20 +224,16 @@
   {
    "lenh": "vcqt-ncc",
    "so": 13
-  },
-  {
-   "lenh": "khieu-nai",
-   "so": 12
   }
  ],
- "du_lieu_den": "2026-11-27T16:58+07:00",
+ "du_lieu_den": "2026-11-30T08:59+07:00",
  "cau_hoi_bo_sung": {
   "da_bo_sung": 21,
   "dang_cho": 24,
   "khong_lam": 0
  },
  "bcqtmh_refresh": {
-  "luc": "2026-11-27T16:52+07:00",
+  "luc": "2026-11-30T07:15+07:00",
   "loi_luc": null
  }
 }
