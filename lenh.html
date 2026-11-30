@@ -115,7 +115,7 @@ a { color:inherit; }
     <p class="tag">Hỏi bằng tiếng Việt. Nhận về bảng số kiểm chứng được.</p>
     <p class="lead">Luna là AI Agent chạy trên Microsoft Teams: hiểu câu hỏi tự nhiên, chọn đúng lệnh trong thư viện, truy vấn DAX trực tiếp trên semantic model <b>BCQTMH</b> đã publish và trả lời bằng bảng số copy thẳng sang Excel – kèm bộ lọc và giờ làm mới dữ liệu để đối chiếu.</p>
     <div class="stats">
-      <div class="stat"><b>37</b><span>lệnh nghiệp vụ</span></div>
+      <div class="stat"><b>38</b><span>lệnh nghiệp vụ</span></div>
       <div class="stat"><b>6</b><span>nhóm chức năng</span></div>
       <div class="stat"><b>1</b><span>nguồn số: BCQTMH</span></div>
       <div class="stat"><b>2×</b><span>làm mới / ngày</span></div>
@@ -144,7 +144,7 @@ a { color:inherit; }
   <div class="flow">
     <div class="node"><div class="n">01 · KÊNH</div><h4>Microsoft Teams</h4><p>Chat riêng 1–1 hoặc tag @Luna trong nhóm, kênh.</p><code>Agents SDK</code></div>
     <div class="node"><div class="n">02 · ROUTER</div><h4>Hiểu câu hỏi</h4><p>Lệnh <b>/...</b> đi thẳng; câu tự nhiên được AI phân loại thành lệnh + tham số.</p><code>Claude Haiku</code></div>
-    <div class="node"><div class="n">03 · THƯ VIỆN</div><h4>37 lệnh nghiệp vụ</h4><p>Mỗi lệnh là truy vấn + mẫu trả lời đã kiểm thử bằng bộ câu hỏi thật.</p><code>DAX cố định</code></div>
+    <div class="node"><div class="n">03 · THƯ VIỆN</div><h4>38 lệnh nghiệp vụ</h4><p>Mỗi lệnh là truy vấn + mẫu trả lời đã kiểm thử bằng bộ câu hỏi thật.</p><code>DAX cố định</code></div>
     <div class="node"><div class="n">04 · DỮ LIỆU</div><h4>BCQTMH</h4><p>Semantic model Power BI đã publish – nguồn số duy nhất, làm mới 07:00 và 12:30.</p><code>Power BI Service</code></div>
     <div class="node"><div class="n">05 · TRẢ LỜI</div><h4>Bảng số chuẩn</h4><p>Số kiểu Bravo, đơn vị ở tiêu đề, ghi bộ lọc + giờ refresh; dài thì xuất Excel.</p><code>Teams · Excel</code></div>
   </div>
@@ -167,12 +167,12 @@ a { color:inherit; }
 
 <div class="tools"><div class="wrap">
   <label class="search"><span>⌕</span><input id="q" type="search" placeholder="Tìm lệnh: leadtime, tồn kho, VAT, Foton…" autocomplete="off"><kbd>/</kbd></label>
-  <nav class="nav"><a href="#nhom-kpi">KPI &amp; leadtime <small>7</small></a><a href="#nhom-mua">Yêu cầu mua &amp; đặt hàng <small>12</small></a><a href="#nhom-hang-ve">Hàng về &amp; lô hàng <small>10</small></a><a href="#nhom-kiem-tra">Kiểm tra dữ liệu Bravo <small>4</small></a><a href="#nhom-kho">Tồn kho <small>1</small></a><a href="#nhom-danh-ba">Danh bạ công cụ &amp; tài liệu <small>3</small></a></nav>
+  <nav class="nav"><a href="#nhom-kpi">KPI &amp; leadtime <small>8</small></a><a href="#nhom-mua">Yêu cầu mua &amp; đặt hàng <small>12</small></a><a href="#nhom-hang-ve">Hàng về &amp; lô hàng <small>10</small></a><a href="#nhom-kiem-tra">Kiểm tra dữ liệu Bravo <small>4</small></a><a href="#nhom-kho">Tồn kho <small>1</small></a><a href="#nhom-danh-ba">Danh bạ công cụ &amp; tài liệu <small>3</small></a></nav>
 </div></div>
 
 <main class="wrap"><p class="param">Đơn vị tiền: thêm `tien-te=usd` hoặc `usd/eur/jpy/cny/krw/vnd`; nhận cả $, €, ¥, 円, 元, ₩, ₫. Không nêu thì giữ bản VND cũ. Ví dụ `/vcqt-ncc usd`, `/dat-hang 2026 tien-te=eur`. Cộng trực tiếp nguyên tệ theo mã tiền trên chứng từ BCQTMH; đồng tiền khác được tách riêng, không quy chéo. Nếu Service chưa cập nhật cột nguyên tệ, Luna tạm trả VND và báo rõ. VAT, tồn kho, tổng CPMH, biến động giá và phiếu chờ duyệt chưa đủ nguyên tệ; giữ tiền nguồn kèm lý do.</p>
   <section class="group" id="nhom-kpi">
-    <div class="group-head"><span class="idx">01</span><h2>KPI &amp; leadtime</h2><code>/lenh kpi</code><span class="count">7 lệnh</span></div>
+    <div class="group-head"><span class="idx">01</span><h2>KPI &amp; leadtime</h2><code>/lenh kpi</code><span class="count">8 lệnh</span></div>
     <div class="cmds">
       <article class="cmd" id="kpi" data-tim="kpi kpi chi phí mua hàng cpmh/fob, từng cấu phần (thuế nk, vc quốc tế, chi phí lấy hàng), chỉ tiêu, cùng kỳ. mặc định 2 ncc hyundai mobis + mobis india ltd. gộp chung; tháng chưa kết thúc là số tạm tính / dự kiến. tháng, năm, ncc, tách riêng ncc, sea/air, kho, nhóm hàng; tien-te=usd/eur/jpy/cny/krw/vnd (hoặc usd/eur/jpy/cny/krw/vnd) cpmh chiphi /kpi 10/2026 /kpi 9 tach /kpi 9 kho:da nhom:ptu kpi dự kiến tháng 10 bao nhiêu?">
         <header><code class="name">/kpi</code><div class="alias"><span>/cpmh</span><span>/chiphi</span></div></header>
@@ -180,6 +180,13 @@ a { color:inherit; }
         <p>CPMH/FOB, từng cấu phần (thuế NK, VC quốc tế, chi phí lấy hàng), chỉ tiêu, cùng kỳ. Mặc định 2 NCC HYUNDAI MOBIS + MOBIS INDIA LTD. gộp chung; tháng chưa kết thúc là số tạm tính / dự kiến.</p>
         <div class="param"><b>Tham số</b><span>tháng, năm, NCC, tách riêng NCC, Sea/Air, kho, nhóm hàng; tien-te=USD/EUR/JPY/CNY/KRW/VND (hoặc usd/eur/jpy/cny/krw/vnd)</span></div>
         <div class="exs"><button class="ex" type="button" data-copy="/kpi 10/2026"><i>›</i>/kpi 10/2026</button><button class="ex" type="button" data-copy="/kpi 9 tach"><i>›</i>/kpi 9 tach</button><button class="ex" type="button" data-copy="/kpi 9 kho:da nhom:ptu"><i>›</i>/kpi 9 kho:da nhom:ptu</button><button class="ex" type="button" data-copy="KPI dự kiến tháng 10 bao nhiêu?"><i>›</i>KPI dự kiến tháng 10 bao nhiêu?</button></div>
+      </article>
+      <article class="cmd" id="thue-nk" data-tim="thue-nk thuế nhập khẩu chỉ khi hỏi riêng thuế nhập khẩu (tiền thuế nk và / hoặc tỷ lệ thuế nk / fob), không hỏi tổng cpmh / kpi chi phí: một bảng có fob và thuế nk bằng vnd và nguyên tệ (mặc định usd; thuế nguyên tệ = tiền thuế ÷ tỷ giá từng dòng bảng kê invoice), tỷ lệ thuế nk / fob; dòng từng năm + tổng cả giai đoạn; thêm thang (hoặc hỏi &quot;từng tháng&quot;) để có dòng từng tháng. năm, tháng, khoảng ngày / nhiều năm, ncc, tách riêng ncc, theo tháng, sea/air, kho, nhóm hàng, tien-te thuenk thue /thue-nk 2026 dtmb002 /thue-nk 01/01/2025-31/12/2026 dtmb002 thang chi phí thuế nhập khẩu của ncc india năm 2025 và 2026, đơn vị usd và tỷ lệ thuế nhập khẩu so với fob thuế nhập khẩu từng tháng năm 2026 của mobis india, tỷ lệ so với fob">
+        <header><code class="name">/thue-nk</code><div class="alias"><span>/thuenk</span><span>/thue</span></div></header>
+        <h3>Thuế nhập khẩu</h3>
+        <p>CHỈ khi hỏi riêng thuế nhập khẩu (tiền thuế NK và / hoặc tỷ lệ thuế NK / FOB), không hỏi tổng CPMH / KPI chi phí: một bảng có FOB và thuế NK bằng VND và nguyên tệ (mặc định USD; thuế nguyên tệ = tiền thuế ÷ tỷ giá từng dòng bảng kê invoice), tỷ lệ thuế NK / FOB; dòng từng năm + tổng cả giai đoạn; thêm thang (hoặc hỏi &quot;từng tháng&quot;) để có dòng từng tháng.</p>
+        <div class="param"><b>Tham số</b><span>năm, tháng, khoảng ngày / nhiều năm, NCC, tách riêng NCC, theo tháng, Sea/Air, kho, nhóm hàng, tien-te</span></div>
+        <div class="exs"><button class="ex" type="button" data-copy="/thue-nk 2026 dtmb002"><i>›</i>/thue-nk 2026 dtmb002</button><button class="ex" type="button" data-copy="/thue-nk 01/01/2025-31/12/2026 dtmb002 thang"><i>›</i>/thue-nk 01/01/2025-31/12/2026 dtmb002 thang</button><button class="ex" type="button" data-copy="Chi phí thuế nhập khẩu của NCC India năm 2025 và 2026, đơn vị USD và tỷ lệ thuế nhập khẩu so với FOB"><i>›</i>Chi phí thuế nhập khẩu của NCC India năm 2025 và 2026, đơn vị USD và tỷ lệ thuế nhập khẩu so với FOB</button><button class="ex" type="button" data-copy="Thuế nhập khẩu từng tháng năm 2026 của Mobis India, tỷ lệ so với FOB"><i>›</i>Thuế nhập khẩu từng tháng năm 2026 của Mobis India, tỷ lệ so với FOB</button></div>
       </article>
       <article class="cmd" id="leadtime" data-tim="leadtime kpi leadtime chỉ khi hỏi kpi / chỉ tiêu / đạt hay không: tỷ lệ dòng hàng air ≤ 22 ngày, sea ≤ 80 ngày so với chỉ tiêu. mặc định 2 ncc mobis gộp chung. tháng, năm, ncc, sea/air, tách riêng ncc, kho, nhóm hàng lt /leadtime 8 /leadtime 9 air /leadtime 9 kho:hn leadtime hàng sea tháng 9 đạt không?">
         <header><code class="name">/leadtime</code><div class="alias"><span>/lt</span></div></header>
@@ -455,7 +462,7 @@ a { color:inherit; }
       </article></div>
   </section>
   <p class="empty" id="rong">Không có lệnh khớp. Thử từ khoá khác – hoặc cứ hỏi Luna bằng câu bình thường.</p>
-  <div class="foot"><span>Bấm vào ví dụ để copy, dán vào chat với Luna. Gõ <code>/lenh</code> trong Teams để xem tóm tắt theo nhóm.</span><span>37 lệnh · 129 ví dụ · cập nhật 30/11/2026</span></div>
+  <div class="foot"><span>Bấm vào ví dụ để copy, dán vào chat với Luna. Gõ <code>/lenh</code> trong Teams để xem tóm tắt theo nhóm.</span><span>38 lệnh · 133 ví dụ · cập nhật 30/11/2026</span></div>
 </main>
 <div class="toast" id="toast">Đã copy</div>
 <script>
