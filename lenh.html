@@ -115,7 +115,7 @@ a { color:inherit; }
     <p class="tag">Hỏi bằng tiếng Việt. Nhận về bảng số kiểm chứng được.</p>
     <p class="lead">Luna là AI Agent chạy trên Microsoft Teams: hiểu câu hỏi tự nhiên, chọn đúng lệnh trong thư viện, truy vấn DAX trực tiếp trên semantic model <b>BCQTMH</b> đã publish và trả lời bằng bảng số copy thẳng sang Excel – kèm bộ lọc và giờ làm mới dữ liệu để đối chiếu.</p>
     <div class="stats">
-      <div class="stat"><b>36</b><span>lệnh nghiệp vụ</span></div>
+      <div class="stat"><b>37</b><span>lệnh nghiệp vụ</span></div>
       <div class="stat"><b>6</b><span>nhóm chức năng</span></div>
       <div class="stat"><b>1</b><span>nguồn số: BCQTMH</span></div>
       <div class="stat"><b>2×</b><span>làm mới / ngày</span></div>
@@ -144,7 +144,7 @@ a { color:inherit; }
   <div class="flow">
     <div class="node"><div class="n">01 · KÊNH</div><h4>Microsoft Teams</h4><p>Chat riêng 1–1 hoặc tag @Luna trong nhóm, kênh.</p><code>Agents SDK</code></div>
     <div class="node"><div class="n">02 · ROUTER</div><h4>Hiểu câu hỏi</h4><p>Lệnh <b>/...</b> đi thẳng; câu tự nhiên được AI phân loại thành lệnh + tham số.</p><code>Claude Haiku</code></div>
-    <div class="node"><div class="n">03 · THƯ VIỆN</div><h4>36 lệnh nghiệp vụ</h4><p>Mỗi lệnh là truy vấn + mẫu trả lời đã kiểm thử bằng bộ câu hỏi thật.</p><code>DAX cố định</code></div>
+    <div class="node"><div class="n">03 · THƯ VIỆN</div><h4>37 lệnh nghiệp vụ</h4><p>Mỗi lệnh là truy vấn + mẫu trả lời đã kiểm thử bằng bộ câu hỏi thật.</p><code>DAX cố định</code></div>
     <div class="node"><div class="n">04 · DỮ LIỆU</div><h4>BCQTMH</h4><p>Semantic model Power BI đã publish – nguồn số duy nhất, làm mới 07:00 và 12:30.</p><code>Power BI Service</code></div>
     <div class="node"><div class="n">05 · TRẢ LỜI</div><h4>Bảng số chuẩn</h4><p>Số kiểu Bravo, đơn vị ở tiêu đề, ghi bộ lọc + giờ refresh; dài thì xuất Excel.</p><code>Teams · Excel</code></div>
   </div>
@@ -167,12 +167,12 @@ a { color:inherit; }
 
 <div class="tools"><div class="wrap">
   <label class="search"><span>⌕</span><input id="q" type="search" placeholder="Tìm lệnh: leadtime, tồn kho, VAT, Foton…" autocomplete="off"><kbd>/</kbd></label>
-  <nav class="nav"><a href="#nhom-kpi">KPI &amp; leadtime <small>6</small></a><a href="#nhom-mua">Yêu cầu mua &amp; đặt hàng <small>12</small></a><a href="#nhom-hang-ve">Hàng về &amp; lô hàng <small>10</small></a><a href="#nhom-kiem-tra">Kiểm tra dữ liệu Bravo <small>4</small></a><a href="#nhom-kho">Tồn kho <small>1</small></a><a href="#nhom-danh-ba">Danh bạ công cụ &amp; tài liệu <small>3</small></a></nav>
+  <nav class="nav"><a href="#nhom-kpi">KPI &amp; leadtime <small>7</small></a><a href="#nhom-mua">Yêu cầu mua &amp; đặt hàng <small>12</small></a><a href="#nhom-hang-ve">Hàng về &amp; lô hàng <small>10</small></a><a href="#nhom-kiem-tra">Kiểm tra dữ liệu Bravo <small>4</small></a><a href="#nhom-kho">Tồn kho <small>1</small></a><a href="#nhom-danh-ba">Danh bạ công cụ &amp; tài liệu <small>3</small></a></nav>
 </div></div>
 
 <main class="wrap"><p class="param">Đơn vị tiền: thêm `tien-te=usd` hoặc `usd/eur/jpy/cny/krw/vnd`; nhận cả $, €, ¥, 円, 元, ₩, ₫. Không nêu thì giữ bản VND cũ. Ví dụ `/vcqt-ncc usd`, `/dat-hang 2026 tien-te=eur`. Cộng trực tiếp nguyên tệ theo mã tiền trên chứng từ BCQTMH; đồng tiền khác được tách riêng, không quy chéo. Nếu Service chưa cập nhật cột nguyên tệ, Luna tạm trả VND và báo rõ. VAT, tồn kho, tổng CPMH, biến động giá và phiếu chờ duyệt chưa đủ nguyên tệ; giữ tiền nguồn kèm lý do.</p>
   <section class="group" id="nhom-kpi">
-    <div class="group-head"><span class="idx">01</span><h2>KPI &amp; leadtime</h2><code>/lenh kpi</code><span class="count">6 lệnh</span></div>
+    <div class="group-head"><span class="idx">01</span><h2>KPI &amp; leadtime</h2><code>/lenh kpi</code><span class="count">7 lệnh</span></div>
     <div class="cmds">
       <article class="cmd" id="kpi" data-tim="kpi kpi chi phí mua hàng cpmh/fob, từng cấu phần (thuế nk, vc quốc tế, chi phí lấy hàng), chỉ tiêu, cùng kỳ. mặc định 2 ncc hyundai mobis + mobis india ltd. gộp chung; tháng chưa kết thúc là số tạm tính / dự kiến. tháng, năm, ncc, tách riêng ncc, sea/air, kho, nhóm hàng; tien-te=usd/eur/jpy/cny/krw/vnd (hoặc usd/eur/jpy/cny/krw/vnd) cpmh chiphi /kpi 10/2026 /kpi 9 tach /kpi 9 kho:da nhom:ptu kpi dự kiến tháng 10 bao nhiêu?">
         <header><code class="name">/kpi</code><div class="alias"><span>/cpmh</span><span>/chiphi</span></div></header>
@@ -201,6 +201,13 @@ a { color:inherit; }
         <p>Top N mã hàng có dòng hàng leadtime vượt ngưỡng: Air trên X ngày, Sea trên Y ngày (mặc định theo KPI: Air 22, Sea 80). Leadtime theo dòng hàng = ngày làm việc từ ngày đặt hàng đến ngày về kho (như leadtime theo line item). 2 bảng: (1) top mã – số dòng vượt ngưỡng, số invoice, leadtime TB / dài nhất / ngắn nhất, SL, FOB; (2) các dòng hàng vượt ngưỡng của các mã đó (số đơn, invoice, ngày đặt / invoice / ship / cập cảng / về kho, leadtime). Xếp mặc định theo số dòng vượt ngưỡng; lt = theo leadtime dài nhất; gia-tri = theo FOB. Mặc định top 20, kỳ về kho từ đầu năm.</p>
         <div class="param"><b>Tham số</b><span>top N, air:X, sea:Y (ngưỡng ngày), năm, tháng, khoảng ngày, NCC, air/sea, kho, nhóm hàng, inv:, ma:, lt / gia-tri, tiền tệ; tien-te=USD/EUR/JPY/CNY/KRW/VND (hoặc usd/eur/jpy/cny/krw/vnd)</span></div>
         <div class="exs"><button class="ex" type="button" data-copy="/top-lt 2026 dtmb002 air:30 sea:90"><i>›</i>/top-lt 2026 dtmb002 air:30 sea:90</button><button class="ex" type="button" data-copy="/top-lt 2026 top50 lt"><i>›</i>/top-lt 2026 top50 lt</button><button class="ex" type="button" data-copy="Top các mã leadtime dài năm 2026 của Mobis India, air trên 30 ngày, sea trên 90 ngày"><i>›</i>Top các mã leadtime dài năm 2026 của Mobis India, air trên 30 ngày, sea trên 90 ngày</button></div>
+      </article>
+      <article class="cmd" id="top-lt-tb" data-tim="top-lt-tb top mã hàng leadtime trung bình top n mã hàng có leadtime trung bình dài nhất, tính trên mọi dòng hàng (không ngưỡng; top mã có dòng vượt ngưỡng air/sea là /top-lt). theo line item (mặc định) = trung bình cộng các dòng; theo giá trị (gia-tri) = bình quân gia quyền fob. chọn chặng: tổng đặt hàng → về kho (mặc định), inv = đặt hàng → invoice, ship = invoice → ship, cang = ship → cập cảng, kho = cập cảng → về kho (ngày làm việc như measure lt.*.line / lt.*.giatri). 2 bảng: (1) top mã – số dòng, số invoice, leadtime tb / dài nhất / ngắn nhất, sl, fob; (2) các dòng hàng của các mã đó. mặc định top 20, kỳ về kho từ đầu năm. top n, chặng (inv / ship / cang / kho / tong), gia-tri (leadtime theo giá trị), năm, tháng, khoảng ngày, ncc, air/sea, kho, nhóm hàng, inv:, ma:, tiền tệ; tien-te=usd/eur/jpy/cny/krw/vnd (hoặc usd/eur/jpy/cny/krw/vnd) top-lt-trung-binh topltb /top-lt-tb 2026 dtmb002 inv top20 /top-lt-tb 2026 dtmb002 inv gia-tri lọc cho tôi danh sách 20 mã của ncc ấn độ có leadtime trung bình dài nhất (theo line item), leadtime tính từ ngày đặt hàng đến ngày lên invoice">
+        <header><code class="name">/top-lt-tb</code><div class="alias"><span>/top-lt-trung-binh</span><span>/topltb</span></div></header>
+        <h3>Top mã hàng leadtime trung bình</h3>
+        <p>Top N mã hàng có leadtime TRUNG BÌNH dài nhất, tính trên mọi dòng hàng (không ngưỡng; top mã có dòng vượt ngưỡng Air/Sea là /top-lt). Theo line item (mặc định) = trung bình cộng các dòng; theo giá trị (gia-tri) = bình quân gia quyền FOB. Chọn chặng: tổng đặt hàng → về kho (mặc định), inv = đặt hàng → invoice, ship = invoice → ship, cang = ship → cập cảng, kho = cập cảng → về kho (ngày làm việc như measure LT.*.Line / LT.*.GiaTri). 2 bảng: (1) top mã – số dòng, số invoice, leadtime TB / dài nhất / ngắn nhất, SL, FOB; (2) các dòng hàng của các mã đó. Mặc định top 20, kỳ về kho từ đầu năm.</p>
+        <div class="param"><b>Tham số</b><span>top N, chặng (inv / ship / cang / kho / tong), gia-tri (leadtime theo giá trị), năm, tháng, khoảng ngày, NCC, air/sea, kho, nhóm hàng, inv:, ma:, tiền tệ; tien-te=USD/EUR/JPY/CNY/KRW/VND (hoặc usd/eur/jpy/cny/krw/vnd)</span></div>
+        <div class="exs"><button class="ex" type="button" data-copy="/top-lt-tb 2026 dtmb002 inv top20"><i>›</i>/top-lt-tb 2026 dtmb002 inv top20</button><button class="ex" type="button" data-copy="/top-lt-tb 2026 dtmb002 inv gia-tri"><i>›</i>/top-lt-tb 2026 dtmb002 inv gia-tri</button><button class="ex" type="button" data-copy="Lọc cho tôi danh sách 20 mã của NCC Ấn Độ có leadtime trung bình dài nhất (theo line item), leadtime tính từ ngày đặt hàng đến ngày lên invoice"><i>›</i>Lọc cho tôi danh sách 20 mã của NCC Ấn Độ có leadtime trung bình dài nhất (theo line item), leadtime tính từ ngày đặt hàng đến ngày lên invoice</button></div>
       </article>
       <article class="cmd" id="co" data-tim="co tỷ lệ áp dụng c/o tỷ lệ giá trị hàng có c/o trong tháng. tháng, năm, ncc /co 9">
         <header><code class="name">/co</code><div class="alias"></div></header>
@@ -448,7 +455,7 @@ a { color:inherit; }
       </article></div>
   </section>
   <p class="empty" id="rong">Không có lệnh khớp. Thử từ khoá khác – hoặc cứ hỏi Luna bằng câu bình thường.</p>
-  <div class="foot"><span>Bấm vào ví dụ để copy, dán vào chat với Luna. Gõ <code>/lenh</code> trong Teams để xem tóm tắt theo nhóm.</span><span>36 lệnh · 126 ví dụ · cập nhật 30/11/2026</span></div>
+  <div class="foot"><span>Bấm vào ví dụ để copy, dán vào chat với Luna. Gõ <code>/lenh</code> trong Teams để xem tóm tắt theo nhóm.</span><span>37 lệnh · 129 ví dụ · cập nhật 30/11/2026</span></div>
 </main>
 <div class="toast" id="toast">Đã copy</div>
 <script>
