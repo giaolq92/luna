@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-07T13:00+07:00",
+ "cap_nhat": "2026-12-07T17:13+07:00",
  "nguoi_dung": {
   "d7": 4,
   "d7_truoc": 4,
@@ -7,19 +7,19 @@
   "d30_truoc": 5
  },
  "cau_hoi": {
-  "hom_nay": 0,
+  "hom_nay": 1,
   "hom_qua_cung_gio": 0,
-  "d7": 19,
+  "d7": 20,
   "d7_truoc": 47,
-  "d30": 184,
+  "d30": 185,
   "d30_truoc": 24
  },
  "nhom_d30": {
   "lenh": 15,
-  "ai": 139,
+  "ai": 140,
   "chua": 30
  },
- "ty_le_tra_loi_d30": 83.7,
+ "ty_le_tra_loi_d30": 83.8,
  "ty_le_lenh_d30": 9.7,
  "phan_hoi_trung_vi_giay_d30": 12.8,
  "theo_ngay": [
@@ -200,7 +200,7 @@
   {
    "ngay": "2026-12-07",
    "lenh": 0,
-   "ai": 0,
+   "ai": 1,
    "chua": 0
   }
  ],
@@ -215,7 +215,7 @@
   },
   {
    "lenh": "giao-hang",
-   "so": 17
+   "so": 18
   },
   {
    "lenh": "khieu-nai",
@@ -226,7 +226,7 @@
    "so": 13
   }
  ],
- "du_lieu_den": "2026-12-05T15:00+07:00",
+ "du_lieu_den": "2026-12-07T17:03+07:00",
  "cau_hoi_bo_sung": {
   "da_bo_sung": 21,
   "dang_cho": 24,
