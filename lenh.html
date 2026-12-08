@@ -115,8 +115,8 @@ a { color:inherit; }
     <p class="tag">Hỏi bằng tiếng Việt. Nhận về bảng số kiểm chứng được.</p>
     <p class="lead">Luna là AI Agent chạy trên Microsoft Teams: hiểu câu hỏi tự nhiên, chọn đúng lệnh trong thư viện, truy vấn DAX trực tiếp trên semantic model <b>BCQTMH</b> đã publish và trả lời bằng bảng số copy thẳng sang Excel – kèm bộ lọc và giờ làm mới dữ liệu để đối chiếu.</p>
     <div class="stats">
-      <div class="stat"><b>40</b><span>lệnh nghiệp vụ</span></div>
-      <div class="stat"><b>6</b><span>nhóm chức năng</span></div>
+      <div class="stat"><b>41</b><span>lệnh nghiệp vụ</span></div>
+      <div class="stat"><b>7</b><span>nhóm chức năng</span></div>
       <div class="stat"><b>1</b><span>nguồn số: BCQTMH</span></div>
       <div class="stat"><b>2×</b><span>làm mới / ngày</span></div>
     </div>
@@ -144,7 +144,7 @@ a { color:inherit; }
   <div class="flow">
     <div class="node"><div class="n">01 · KÊNH</div><h4>Microsoft Teams</h4><p>Chat riêng 1–1 hoặc tag @Luna trong nhóm, kênh.</p><code>Agents SDK</code></div>
     <div class="node"><div class="n">02 · ROUTER</div><h4>Hiểu câu hỏi</h4><p>Lệnh <b>/...</b> đi thẳng; câu tự nhiên được AI phân loại thành lệnh + tham số.</p><code>Claude Haiku</code></div>
-    <div class="node"><div class="n">03 · THƯ VIỆN</div><h4>40 lệnh nghiệp vụ</h4><p>Mỗi lệnh là truy vấn + mẫu trả lời đã kiểm thử bằng bộ câu hỏi thật.</p><code>DAX cố định</code></div>
+    <div class="node"><div class="n">03 · THƯ VIỆN</div><h4>41 lệnh nghiệp vụ</h4><p>Mỗi lệnh là truy vấn + mẫu trả lời đã kiểm thử bằng bộ câu hỏi thật.</p><code>DAX cố định</code></div>
     <div class="node"><div class="n">04 · DỮ LIỆU</div><h4>BCQTMH</h4><p>Semantic model Power BI đã publish – nguồn số duy nhất, làm mới 07:00 và 12:30.</p><code>Power BI Service</code></div>
     <div class="node"><div class="n">05 · TRẢ LỜI</div><h4>Bảng số chuẩn</h4><p>Số kiểu Bravo, đơn vị ở tiêu đề, ghi bộ lọc + giờ refresh; dài thì xuất Excel.</p><code>Teams · Excel</code></div>
   </div>
@@ -167,7 +167,7 @@ a { color:inherit; }
 
 <div class="tools"><div class="wrap">
   <label class="search"><span>⌕</span><input id="q" type="search" placeholder="Tìm lệnh: leadtime, tồn kho, VAT, Foton…" autocomplete="off"><kbd>/</kbd></label>
-  <nav class="nav"><a href="#nhom-kpi">KPI &amp; leadtime <small>9</small></a><a href="#nhom-mua">Yêu cầu mua &amp; đặt hàng <small>12</small></a><a href="#nhom-hang-ve">Hàng về &amp; lô hàng <small>11</small></a><a href="#nhom-kiem-tra">Kiểm tra dữ liệu Bravo <small>4</small></a><a href="#nhom-kho">Tồn kho <small>1</small></a><a href="#nhom-danh-ba">Danh bạ công cụ &amp; tài liệu <small>3</small></a></nav>
+  <nav class="nav"><a href="#nhom-kpi">KPI &amp; leadtime <small>9</small></a><a href="#nhom-mua">Yêu cầu mua &amp; đặt hàng <small>12</small></a><a href="#nhom-hang-ve">Hàng về &amp; lô hàng <small>11</small></a><a href="#nhom-kiem-tra">Kiểm tra dữ liệu Bravo <small>4</small></a><a href="#nhom-kho">Tồn kho <small>1</small></a><a href="#nhom-danh-ba">Danh bạ công cụ &amp; tài liệu <small>3</small></a><a href="#nhom-he-thong">Hệ thống &amp; cập nhật dữ liệu <small>1</small></a></nav>
 </div></div>
 
 <main class="wrap"><p class="param">Đơn vị tiền: thêm `tien-te=usd` hoặc `usd/eur/jpy/cny/krw/vnd`; nhận cả $, €, ¥, 円, 元, ₩, ₫. Không nêu thì giữ bản VND cũ. Ví dụ `/vcqt-ncc usd`, `/dat-hang 2026 tien-te=eur`. Cộng trực tiếp nguyên tệ theo mã tiền trên chứng từ BCQTMH; đồng tiền khác được tách riêng, không quy chéo. Nếu Service chưa cập nhật cột nguyên tệ, Luna tạm trả VND và báo rõ. VAT, tồn kho, tổng CPMH, biến động giá và phiếu chờ duyệt chưa đủ nguyên tệ; giữ tiền nguồn kèm lý do.</p>
@@ -475,8 +475,19 @@ a { color:inherit; }
         <div class="exs"><button class="ex" type="button" data-copy="/chi-tieu leadtime"><i>›</i>/chi-tieu leadtime</button><button class="ex" type="button" data-copy="/chi-tieu CPMH"><i>›</i>/chi-tieu CPMH</button><button class="ex" type="button" data-copy="Tỷ lệ C/O tính thế nào?"><i>›</i>Tỷ lệ C/O tính thế nào?</button></div>
       </article></div>
   </section>
+  <section class="group" id="nhom-he-thong">
+    <div class="group-head"><span class="idx">07</span><h2>Hệ thống &amp; cập nhật dữ liệu</h2><code>/lenh he-thong</code><span class="count">1 lệnh</span></div>
+    <div class="cmds">
+      <article class="cmd" id="lam-moi" data-tim="lam-moi làm mới dữ liệu bcqtmh chỉ khi người hỏi yêu cầu kiểm tra / cập nhật / làm mới (refresh) dữ liệu bcqtmh lên bản mới nhất trên power bi service và báo lại khi xong (không hỏi số liệu báo cáo cụ thể). không lam_moi refresh cap-nhat-du-lieu /lam-moi kiểm tra lại dữ liệu mới nhất làm mới dữ liệu cập nhật dữ liệu mới nhất refresh">
+        <header><code class="name">/lam-moi</code><div class="alias"><span>/lam_moi</span><span>/refresh</span><span>/cap-nhat-du-lieu</span></div></header>
+        <h3>Làm mới dữ liệu BCQTMH</h3>
+        <p>CHỈ khi người hỏi yêu cầu kiểm tra / cập nhật / làm mới (refresh) dữ liệu BCQTMH lên bản mới nhất trên Power BI Service và báo lại khi xong (không hỏi số liệu báo cáo cụ thể).</p>
+        <div class="param"><b>Tham số</b><span>không</span></div>
+        <div class="exs"><button class="ex" type="button" data-copy="/lam-moi"><i>›</i>/lam-moi</button><button class="ex" type="button" data-copy="kiểm tra lại dữ liệu mới nhất"><i>›</i>kiểm tra lại dữ liệu mới nhất</button><button class="ex" type="button" data-copy="làm mới dữ liệu"><i>›</i>làm mới dữ liệu</button><button class="ex" type="button" data-copy="cập nhật dữ liệu mới nhất"><i>›</i>cập nhật dữ liệu mới nhất</button><button class="ex" type="button" data-copy="refresh"><i>›</i>refresh</button></div>
+      </article></div>
+  </section>
   <p class="empty" id="rong">Không có lệnh khớp. Thử từ khoá khác – hoặc cứ hỏi Luna bằng câu bình thường.</p>
-  <div class="foot"><span>Bấm vào ví dụ để copy, dán vào chat với Luna. Gõ <code>/lenh</code> trong Teams để xem tóm tắt theo nhóm.</span><span>40 lệnh · 143 ví dụ · cập nhật 05/12/2026</span></div>
+  <div class="foot"><span>Bấm vào ví dụ để copy, dán vào chat với Luna. Gõ <code>/lenh</code> trong Teams để xem tóm tắt theo nhóm.</span><span>41 lệnh · 148 ví dụ · cập nhật 08/12/2026</span></div>
 </main>
 <div class="toast" id="toast">Đã copy</div>
 <script>
