@@ -1,27 +1,27 @@
 {
- "cap_nhat": "2026-12-22T07:30+07:00",
+ "cap_nhat": "2026-12-22T10:00+07:00",
  "nguoi_dung": {
-  "d7": 0,
+  "d7": 1,
   "d7_truoc": 3,
   "d30": 7,
   "d30_truoc": 10
  },
  "cau_hoi": {
-  "hom_nay": 0,
+  "hom_nay": 4,
   "hom_qua_cung_gio": 0,
-  "d7": 0,
+  "d7": 4,
   "d7_truoc": 3,
-  "d30": 80,
+  "d30": 84,
   "d30_truoc": 142
  },
  "nhom_d30": {
   "lenh": 3,
-  "ai": 66,
-  "chua": 11
+  "ai": 68,
+  "chua": 13
  },
- "ty_le_tra_loi_d30": 86.2,
- "ty_le_lenh_d30": 4.3,
- "phan_hoi_trung_vi_giay_d30": 16.2,
+ "ty_le_tra_loi_d30": 84.5,
+ "ty_le_lenh_d30": 4.2,
+ "phan_hoi_trung_vi_giay_d30": 16.5,
  "theo_ngay": [
   {
    "ngay": "2026-11-23",
@@ -200,8 +200,8 @@
   {
    "ngay": "2026-12-22",
    "lenh": 0,
-   "ai": 0,
-   "chua": 0
+   "ai": 2,
+   "chua": 2
   }
  ],
  "top_lenh_d30": [
@@ -211,7 +211,7 @@
   },
   {
    "lenh": "leadtime-tb",
-   "so": 11
+   "so": 12
   },
   {
    "lenh": "giao-hang",
@@ -226,7 +226,7 @@
    "so": 7
   }
  ],
- "du_lieu_den": "2026-12-15T14:11+07:00",
+ "du_lieu_den": "2026-12-22T09:59+07:00",
  "cau_hoi_bo_sung": {
   "da_bo_sung": 21,
   "dang_cho": 24,
