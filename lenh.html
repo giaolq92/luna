@@ -115,7 +115,7 @@ a { color:inherit; }
     <p class="tag">Hỏi bằng tiếng Việt. Nhận về bảng số kiểm chứng được.</p>
     <p class="lead">Luna là AI Agent chạy trên Microsoft Teams: hiểu câu hỏi tự nhiên, chọn đúng lệnh trong thư viện, truy vấn DAX trực tiếp trên semantic model <b>BCQTMH</b> đã publish và trả lời bằng bảng số copy thẳng sang Excel – kèm bộ lọc và giờ làm mới dữ liệu để đối chiếu.</p>
     <div class="stats">
-      <div class="stat"><b>41</b><span>lệnh nghiệp vụ</span></div>
+      <div class="stat"><b>42</b><span>lệnh nghiệp vụ</span></div>
       <div class="stat"><b>7</b><span>nhóm chức năng</span></div>
       <div class="stat"><b>1</b><span>nguồn số: BCQTMH</span></div>
       <div class="stat"><b>2×</b><span>làm mới / ngày</span></div>
@@ -144,7 +144,7 @@ a { color:inherit; }
   <div class="flow">
     <div class="node"><div class="n">01 · KÊNH</div><h4>Microsoft Teams</h4><p>Chat riêng 1–1 hoặc tag @Luna trong nhóm, kênh.</p><code>Agents SDK</code></div>
     <div class="node"><div class="n">02 · ROUTER</div><h4>Hiểu câu hỏi</h4><p>Lệnh <b>/...</b> đi thẳng; câu tự nhiên được AI phân loại thành lệnh + tham số.</p><code>Claude Haiku</code></div>
-    <div class="node"><div class="n">03 · THƯ VIỆN</div><h4>41 lệnh nghiệp vụ</h4><p>Mỗi lệnh là truy vấn + mẫu trả lời đã kiểm thử bằng bộ câu hỏi thật.</p><code>DAX cố định</code></div>
+    <div class="node"><div class="n">03 · THƯ VIỆN</div><h4>42 lệnh nghiệp vụ</h4><p>Mỗi lệnh là truy vấn + mẫu trả lời đã kiểm thử bằng bộ câu hỏi thật.</p><code>DAX cố định</code></div>
     <div class="node"><div class="n">04 · DỮ LIỆU</div><h4>BCQTMH</h4><p>Semantic model Power BI đã publish – nguồn số duy nhất, làm mới 07:00 và 12:30.</p><code>Power BI Service</code></div>
     <div class="node"><div class="n">05 · TRẢ LỜI</div><h4>Bảng số chuẩn</h4><p>Số kiểu Bravo, đơn vị ở tiêu đề, ghi bộ lọc + giờ refresh; dài thì xuất Excel.</p><code>Teams · Excel</code></div>
   </div>
@@ -167,7 +167,7 @@ a { color:inherit; }
 
 <div class="tools"><div class="wrap">
   <label class="search"><span>⌕</span><input id="q" type="search" placeholder="Tìm lệnh: leadtime, tồn kho, VAT, Foton…" autocomplete="off"><kbd>/</kbd></label>
-  <nav class="nav"><a href="#nhom-kpi">KPI &amp; leadtime <small>9</small></a><a href="#nhom-mua">Yêu cầu mua &amp; đặt hàng <small>12</small></a><a href="#nhom-hang-ve">Hàng về &amp; lô hàng <small>11</small></a><a href="#nhom-kiem-tra">Kiểm tra dữ liệu Bravo <small>4</small></a><a href="#nhom-kho">Tồn kho <small>1</small></a><a href="#nhom-danh-ba">Danh bạ công cụ &amp; tài liệu <small>3</small></a><a href="#nhom-he-thong">Hệ thống &amp; cập nhật dữ liệu <small>1</small></a></nav>
+  <nav class="nav"><a href="#nhom-kpi">KPI &amp; leadtime <small>9</small></a><a href="#nhom-mua">Yêu cầu mua &amp; đặt hàng <small>13</small></a><a href="#nhom-hang-ve">Hàng về &amp; lô hàng <small>11</small></a><a href="#nhom-kiem-tra">Kiểm tra dữ liệu Bravo <small>4</small></a><a href="#nhom-kho">Tồn kho <small>1</small></a><a href="#nhom-danh-ba">Danh bạ công cụ &amp; tài liệu <small>3</small></a><a href="#nhom-he-thong">Hệ thống &amp; cập nhật dữ liệu <small>1</small></a></nav>
 </div></div>
 
 <main class="wrap"><p class="param">Đơn vị tiền: thêm `tien-te=usd` hoặc `usd/eur/jpy/cny/krw/vnd`; nhận cả $, €, ¥, 円, 元, ₩, ₫. Không nêu thì giữ bản VND cũ. Ví dụ `/vcqt-ncc usd`, `/dat-hang 2026 tien-te=eur`. Cộng trực tiếp nguyên tệ theo mã tiền trên chứng từ BCQTMH; đồng tiền khác được tách riêng, không quy chéo. Nếu Service chưa cập nhật cột nguyên tệ, Luna tạm trả VND và báo rõ. VAT, tồn kho, tổng CPMH, biến động giá và phiếu chờ duyệt chưa đủ nguyên tệ; giữ tiền nguồn kèm lý do.</p>
@@ -239,7 +239,7 @@ a { color:inherit; }
       </article></div>
   </section>
   <section class="group" id="nhom-mua">
-    <div class="group-head"><span class="idx">02</span><h2>Yêu cầu mua &amp; đặt hàng</h2><code>/lenh mua</code><span class="count">12 lệnh</span></div>
+    <div class="group-head"><span class="idx">02</span><h2>Yêu cầu mua &amp; đặt hàng</h2><code>/lenh mua</code><span class="count">13 lệnh</span></div>
     <div class="cmds">
       <article class="cmd" id="yeu-cau-mua" data-tim="yeu-cau-mua giá trị yêu cầu mua hàng giá trị phiếu yêu cầu mua hàng trong tháng, chia sea/air, so cùng kỳ. kỳ nhiều tháng thì thêm bảng từng tháng. tháng, năm, ncc; tien-te=usd/eur/jpy/cny/krw/vnd (hoặc usd/eur/jpy/cny/krw/vnd) ycmh /yeu-cau-mua 10">
         <header><code class="name">/yeu-cau-mua</code><div class="alias"><span>/ycmh</span></div></header>
@@ -268,6 +268,13 @@ a { color:inherit; }
         <p>Số đơn, tổng giá trị đơn, giá trị bình quân mỗi đơn, số đơn bình quân mỗi tháng và chi tiết từng tháng. N tháng gần nhất mặc định là N tháng đã kết thúc (mặc định 3); có tháng/năm thì là kỳ kết thúc. Hoặc tính trong một khoảng ngày tùy chọn (từ ngày đến ngày). Không chọn Sea/Air thì có thêm bảng chia Sea / Air kèm dòng tổng. Hỗ trợ NCC và Sea/Air, gồm hàng nội địa.</p>
         <div class="param"><b>Tham số</b><span>số tháng (so_thang), tháng/năm kết thúc, khoảng ngày (tu_ngay, den_ngay), NCC, Sea/Air; tien-te=USD/EUR/JPY/CNY/KRW/VND (hoặc usd/eur/jpy/cny/krw/vnd)</span></div>
         <div class="exs"><button class="ex" type="button" data-copy="/thong-ke-don 3thang air"><i>›</i>/thong-ke-don 3thang air</button><button class="ex" type="button" data-copy="/thong-ke-don 31/10/2026-9/11/2026 hhka161"><i>›</i>/thong-ke-don 31/10/2026-9/11/2026 hhka161</button><button class="ex" type="button" data-copy="Tính tổng số đơn hàng từ 31/10/2026 đến 9/11/2026 của Foton"><i>›</i>Tính tổng số đơn hàng từ 31/10/2026 đến 9/11/2026 của Foton</button><button class="ex" type="button" data-copy="Đơn khẩn Foton trung bình bao nhiêu đơn mỗi tháng trong 3 tháng gần nhất?"><i>›</i>Đơn khẩn Foton trung bình bao nhiêu đơn mỗi tháng trong 3 tháng gần nhất?</button></div>
+      </article>
+      <article class="cmd" id="don-bang-0" data-tim="don-bang-0 đơn có số lượng, giá trị bằng 0 tìm các đơn đặt hàng mua có dòng hàng số lượng và giá trị đều bằng 0: tách đơn bằng 0 toàn bộ và đơn chỉ một phần dòng bằng 0, kèm chi tiết từng dòng. thêm chua-gia để tìm dòng có số lượng nhưng chưa có giá trị (giá trị bằng 0). kỳ giống /thong-ke-don. tháng, năm, số tháng (so_thang), khoảng ngày (tu_ngay, den_ngay), ncc, sea/air, kho, nk/nd, số đơn (phieu:), mã hàng (ma:), giao dịch (gd:, tengd:), xuất xứ (xx:), chua-gia; tien-te=usd/eur/jpy/cny/krw/vnd (hoặc usd/eur/jpy/cny/krw/vnd) don-0 don0 /don-bang-0 11/2026 hhka148 /don-bang-0 2026 dtmb002 chua-gia tháng 11/2026, ncc hhka148, tìm các đơn có số lượng và giá trị đặt hàng bằng 0">
+        <header><code class="name">/don-bang-0</code><div class="alias"><span>/don-0</span><span>/don0</span></div></header>
+        <h3>Đơn có số lượng, giá trị bằng 0</h3>
+        <p>Tìm các đơn đặt hàng mua có dòng hàng số lượng VÀ giá trị đều bằng 0: tách đơn bằng 0 toàn bộ và đơn chỉ một phần dòng bằng 0, kèm chi tiết từng dòng. Thêm chua-gia để tìm dòng có số lượng nhưng chưa có giá trị (giá trị bằng 0). Kỳ giống /thong-ke-don.</p>
+        <div class="param"><b>Tham số</b><span>tháng, năm, số tháng (so_thang), khoảng ngày (tu_ngay, den_ngay), NCC, Sea/Air, kho, nk/nd, số đơn (phieu:), mã hàng (ma:), giao dịch (gd:, tengd:), xuất xứ (xx:), chua-gia; tien-te=USD/EUR/JPY/CNY/KRW/VND (hoặc usd/eur/jpy/cny/krw/vnd)</span></div>
+        <div class="exs"><button class="ex" type="button" data-copy="/don-bang-0 11/2026 hhka148"><i>›</i>/don-bang-0 11/2026 hhka148</button><button class="ex" type="button" data-copy="/don-bang-0 2026 dtmb002 chua-gia"><i>›</i>/don-bang-0 2026 dtmb002 chua-gia</button><button class="ex" type="button" data-copy="Tháng 11/2026, NCC HHKA148, tìm các đơn có số lượng và giá trị đặt hàng bằng 0"><i>›</i>Tháng 11/2026, NCC HHKA148, tìm các đơn có số lượng và giá trị đặt hàng bằng 0</button></div>
       </article>
       <article class="cmd" id="so-ma-hang" data-tim="so-ma-hang số mã hàng đã đặt số mã hàng khác nhau (không trùng) trên đơn đặt hàng theo từng tháng và cả kỳ, kèm số dòng hàng. kỳ giống /thong-ke-don: n tháng gần nhất (mặc định 3 tháng đã kết thúc), tháng/năm, hoặc khoảng ngày. số mã cả kỳ không bằng tổng các tháng vì một mã chỉ đếm 1 lần. số tháng (so_thang), tháng/năm, khoảng ngày (tu_ngay, den_ngay), ncc, sea/air, kho, nk/nd somahang ma-dat /so-ma-hang 2026 dtmb002 /so-ma-hang 10/2026 hhka161 air số lượng mã hàng đặt năm 2026 theo từng tháng của mobis india">
         <header><code class="name">/so-ma-hang</code><div class="alias"><span>/somahang</span><span>/ma-dat</span></div></header>
@@ -487,7 +494,7 @@ a { color:inherit; }
       </article></div>
   </section>
   <p class="empty" id="rong">Không có lệnh khớp. Thử từ khoá khác – hoặc cứ hỏi Luna bằng câu bình thường.</p>
-  <div class="foot"><span>Bấm vào ví dụ để copy, dán vào chat với Luna. Gõ <code>/lenh</code> trong Teams để xem tóm tắt theo nhóm.</span><span>41 lệnh · 151 ví dụ · cập nhật 09/12/2026</span></div>
+  <div class="foot"><span>Bấm vào ví dụ để copy, dán vào chat với Luna. Gõ <code>/lenh</code> trong Teams để xem tóm tắt theo nhóm.</span><span>42 lệnh · 154 ví dụ · cập nhật 22/12/2026</span></div>
 </main>
 <div class="toast" id="toast">Đã copy</div>
 <script>
