@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-24T16:00+07:00",
+ "cap_nhat": "2026-12-25T08:11+07:00",
  "nguoi_dung": {
   "d7": 1,
   "d7_truoc": 2,
@@ -23,12 +23,6 @@
  "ty_le_lenh_d30": 4.1,
  "phan_hoi_trung_vi_giay_d30": 17.1,
  "theo_ngay": [
-  {
-   "ngay": "2026-11-25",
-   "lenh": 0,
-   "ai": 0,
-   "chua": 0
-  },
   {
    "ngay": "2026-11-26",
    "lenh": 0,
@@ -202,6 +196,12 @@
    "lenh": 0,
    "ai": 0,
    "chua": 0
+  },
+  {
+   "ngay": "2026-12-25",
+   "lenh": 0,
+   "ai": 0,
+   "chua": 0
   }
  ],
  "top_lenh_d30": [
@@ -233,7 +233,7 @@
   "khong_lam": 0
  },
  "bcqtmh_refresh": {
-  "luc": "2026-12-24T15:49+07:00",
+  "luc": "2026-12-25T07:12+07:00",
   "loi_luc": null
  }
 }
